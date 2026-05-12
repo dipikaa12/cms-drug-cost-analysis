@@ -1,0 +1,13 @@
+# Data files — too large to commit
+data/raw/
+data/processed/
+
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Outputs
+outputs/*.png
